@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "ask": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./server/index.mjs"],
+      "extensions": {
+        "dev.kiro": {
+          "disabled": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "kiro-ask",
+  "version": "0.1.0",
+  "description": "Structured ask_user tool: the agent asks tabbed single/multi-select questions with recommended options, free-form answers, notes and a review step, and gets normalized answers back instead of guessing.",
+  "author": {
+    "name": "Kristofer Nilsson",
+    "url": "https://github.com/kristofer84"
+  },
+  "keywords": [
+    "ask",
+    "ask user",
+    "clarify",
+    "clarification",
+    "question",
+    "questions",
+    "choose",
+    "decide",
+    "options",
+    "which one",
+    "kiro",
+    "mcp",
+    "elicitation",
+    "pi-ask"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/kristofer84/kiro-ask#readme",
+  "repository": "https://github.com/kristofer84/kiro-ask"
+}

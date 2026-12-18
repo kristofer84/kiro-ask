@@ -1,0 +1,31 @@
+{
+  "name": "kiro-ask",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Structured ask tool (pi-ask style) for Kiro CLI via MCP elicitation",
+  "license": "MIT",
+  "author": "Kristofer Nilsson (https://github.com/kristofer84)",
+  "homepage": "https://github.com/kristofer84/kiro-ask#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kristofer84/kiro-ask.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kristofer84/kiro-ask/issues"
+  },
+  "keywords": [
+    "kiro",
+    "kiro-cli",
+    "mcp",
+    "elicitation",
+    "ask",
+    "agent-plugins"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
